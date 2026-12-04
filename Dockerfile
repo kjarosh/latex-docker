@@ -1,4 +1,4 @@
-FROM alpine:3.22.1
+FROM alpine:3.25.0
 
 # installation settings
 ARG TL_MIRROR="https://texlive.info/CTAN/systems/texlive/tlnet"
